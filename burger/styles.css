@@ -1,0 +1,13 @@
+.burger-menu {
+  width: 24px;           /* Lebar total ikon */
+  cursor: pointer;
+}
+
+.burger-menu span {
+  display: block;        /* Agar span bisa diberi lebar & tinggi */
+  width: 100%;           /* Mengikuti lebar kontainer (30px) */
+  height: 4px;           /* Ketebalan garis */
+  background-color: #333;/* Warna garis */
+  margin: 5px 0;         /* Jarak antar garis (atas & bawah) */
+  border-radius: 2px;    /* Agar ujung garis agak bulat (opsional) */
+}

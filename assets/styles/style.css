@@ -9,20 +9,6 @@ body {
    background-color: #f9f5ed;
 }
 
-.burger-menu {
-  width: 30px;           /* Lebar total ikon */
-  cursor: pointer;
-}
-
-.burger-menu span {
-  display: block;        /* Agar span bisa diberi lebar & tinggi */
-  width: 100%;           /* Mengikuti lebar kontainer (30px) */
-  height: 4px;           /* Ketebalan garis */
-  background-color: #333;/* Warna garis */
-  margin: 5px 0;         /* Jarak antar garis (atas & bawah) */
-  border-radius: 2px;    /* Agar ujung garis agak bulat (opsional) */
-}
-
 .header {
   display: flex;
   gap: 20px;
@@ -58,4 +44,18 @@ h1 {
 
 .image-hero img {
   width: 100%;
+}
+
+.burger-menu {
+  width: 24px;
+  cursor: pointer;
+}
+
+.burger-menu span {
+  display: block;
+  background-color: #333;
+  height: 4px;
+  width: 100%;
+  margin: 4px;
+  border-radius: 2px;
 }
