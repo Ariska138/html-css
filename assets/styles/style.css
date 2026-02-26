@@ -59,3 +59,9 @@ h1 {
   margin: 4px;
   border-radius: 2px;
 }
+
+@media (min-width : 768px){
+  .burger-menu {
+    display: none;
+  }
+}
