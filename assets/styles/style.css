@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: "Inter", sans-serif;
+   background-color: #f9f5ed;
+}
+
+.burger-menu {
+  width: 30px;           /* Lebar total ikon */
+  cursor: pointer;
+}
+
+.burger-menu span {
+  display: block;        /* Agar span bisa diberi lebar & tinggi */
+  width: 100%;           /* Mengikuti lebar kontainer (30px) */
+  height: 4px;           /* Ketebalan garis */
+  background-color: #333;/* Warna garis */
+  margin: 5px 0;         /* Jarak antar garis (atas & bawah) */
+  border-radius: 2px;    /* Agar ujung garis agak bulat (opsional) */
+}
+
+.header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 16px;
+}
+
+#hero {
+  padding: 32px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.resume {
+  font-weight: 300;
+  margin-bottom: 32px;
+}
+
+.btn-primary {
+  background-color: #3b855b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.image-hero {
+  padding-top: 20px;
+}
+
+.image-hero img {
+  width: 100%;
+}
